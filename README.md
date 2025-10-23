@@ -1,30 +1,24 @@
-ASTRA - Your Personal Desktop Assistant
-Overview
+# ASTRA - Your Personal Assistant
 
-ASTRA is an AI-powered desktop assistant designed to perform various tasks using voice commands or text input. It enhances productivity by automating repetitive tasks and providing quick access to essential functions.
+## Overview
+ASTRA is an AI-powered **desktop assistant** designed to perform various tasks using voice commands or text input.  
+It enhances productivity by automating repetitive tasks and providing quick access to essential functions.
 
-Features
+## Features
+- **Voice Recognition**: Interact using voice commands  
+- **Text-to-Speech**: Responds with a human-like voice  
+- **Task Automation**: Open applications, search the web, send emails, and more  
+- **Weather Updates**: Get real-time weather information  
+- **News Briefing**: Stay updated with the latest headlines  
+- **System Controls**: Adjust volume, shut down, restart, or lock the system  
+- **Customizable**: Easily extend functionality with additional modules  
 
-Voice Recognition: Interact using natural voice commands
-
-Text-to-Speech: Responds with a human-like voice
-
-Task Automation: Open applications, search the web, send emails, and more
-
-Weather Updates: Get real-time weather information
-
-News Briefing: Stay updated with the latest headlines
-
-System Controls: Adjust volume, shut down, restart, or lock the system
-
-Customizable: Easily extend functionality with additional modules
-
-Installation
-Prerequisites
-
+## Installation
+### Prerequisites
 Ensure you have Python installed (>=3.7). Install dependencies using:
-
+```bash
 pip install -r requirements.txt
+
 
 Running ASTRA
 
@@ -48,13 +42,13 @@ Give voice commands like:
 
 Future Improvements
 
-AI-driven conversational capabilities
+AI-driven conversation capabilities
 
 Integration with smart home devices
 
 Multi-language support
 
-Enhanced UI for better interaction
+Improved UI for better user interaction
 
 Contributing
 
